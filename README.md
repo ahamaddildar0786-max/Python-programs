@@ -44,7 +44,7 @@ python calculator.py
 - Math Functions
 
 ## Author
-Dildar
+Dildar ahamad
 
 ## Project Status
 Completed
